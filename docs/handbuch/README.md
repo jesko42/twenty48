@@ -6,7 +6,7 @@ die sie begleiten. Lizenz: MIT, wie das ganze Repo.
 
 Das Handbuch ist in Kapitel aufgeteilt, damit man einzelne Teile ausdrucken oder verlinken kann.
 Die Vorlagen unter `vorlagen/` sind zum Kopieren in das eigene Projekt gedacht.
-`scripts/build-handbuch.sh` fügt alles zu einer Datei und einem PDF zusammen.
+`scripts/build-handbuch.sh` fügt alles zu einer Datei und einem PDF zusammen; die aktuelle Fassung liegt als [HANDBUCH.pdf](HANDBUCH.pdf) bei.
 
 | Kapitel | Inhalt | Für wen |
 | --- | --- | --- |
