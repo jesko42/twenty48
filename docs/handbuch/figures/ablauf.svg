@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" font-family="Helvetica, Arial, sans-serif" font-size="15">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#333"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0392b"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+  </defs>
+  <text x="480" y="34" text-anchor="middle" font-size="19" font-weight="bold" fill="#222">Fünf Schritte, immer in dieser Reihenfolge, für jedes Feature und jeden Bug</text>
+
+  <!-- boxes: x, width 150, y 90..170 -->
+  <g stroke="#333" stroke-width="1.5" fill="#eef3fb">
+    <rect x="20"  y="90" width="150" height="80" rx="8"/>
+    <rect x="208" y="90" width="150" height="80" rx="8"/>
+    <rect x="396" y="90" width="150" height="80" rx="8"/>
+    <rect x="584" y="90" width="150" height="80" rx="8"/>
+    <rect x="772" y="90" width="160" height="80" rx="8"/>
+  </g>
+  <g fill="#222" text-anchor="middle">
+    <text x="95" y="120" font-weight="bold">1  Spec</text>
+    <text x="95" y="142" font-size="13">Anforderung + Beispiel</text>
+    <text x="95" y="160" font-size="13">in SPEC.md</text>
+    <text x="283" y="120" font-weight="bold">2  Regeln</text>
+    <text x="283" y="142" font-size="13">Regeldatei da,</text>
+    <text x="283" y="160" font-size="13">KI liest sie</text>
+    <text x="471" y="120" font-weight="bold">3  Test</text>
+    <text x="471" y="142" font-size="13">KI schreibt den Test,</text>
+    <text x="471" y="160" font-size="13" fill="#b0392b" font-weight="bold">rot sehen</text>
+    <text x="659" y="120" font-weight="bold">Code</text>
+    <text x="659" y="142" font-size="13">KI schreibt den Code,</text>
+    <text x="659" y="160" font-size="13" fill="#2a7d3f" font-weight="bold">grün sehen</text>
+    <text x="852" y="120" font-weight="bold">4 + 5  Commit, PR</text>
+    <text x="852" y="142" font-size="13">Gate-Checkliste, Push,</text>
+    <text x="852" y="160" font-size="13">zweites Augenpaar</text>
+  </g>
+
+  <!-- forward arrows -->
+  <g stroke="#333" stroke-width="1.5" fill="none" marker-end="url(#arrow)">
+    <path d="M170 130 H206"/>
+    <path d="M358 130 H394"/>
+    <path d="M546 130 H582"/>
+    <path d="M734 130 H770"/>
+  </g>
+
+  <!-- loop: Code stays red -> back to Test -->
+  <path d="M659 170 V215 H471 V172" stroke="#b0392b" stroke-width="1.5" fill="none" marker-end="url(#arrow-red)"/>
+  <text x="565" y="233" text-anchor="middle" font-size="13" fill="#b0392b">Test bleibt rot: Code ändern, nie den Test</text>
+
+  <!-- loop: PR red -> back to Test -->
+  <path d="M852 170 V255 H430 V172" stroke="#b0392b" stroke-width="1.5" fill="none" stroke-dasharray="6 4" marker-end="url(#arrow-red)"/>
+  <text x="700" y="273" text-anchor="middle" font-size="13" fill="#b0392b">Ampel im Gate rot: zurück zum Test</text>
+
+  <!-- next feature: PR -> Spec, over the top -->
+  <path d="M852 90 V62 H95 V88" stroke="#1f5fbf" stroke-width="1.5" fill="none" marker-end="url(#arrow-blue)"/>
+  <text x="330" y="57" text-anchor="middle" font-size="13" fill="#1f5fbf">nächste Anforderung oder nächster Bug</text>
+</svg>
