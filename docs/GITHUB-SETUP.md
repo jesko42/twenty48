@@ -7,7 +7,7 @@ scripts/github-setup.sh <owner>/twenty48        # oder: ... --private
 
 Das Skript legt das Repo an, pusht alle Branches, setzt den Code Owner, schützt `main`
 (PR-Pflicht, alle fünf CI-Checks erforderlich, kein Force-Push, lineare Historie),
-aktiviert Squash-Merges und löscht gemergte Branches automatisch.
+erlaubt nur Rebase-Merges. Gemergte Branches bleiben erhalten, sie werden nie automatisch gelöscht.
 
 Danach:
 
