@@ -66,8 +66,8 @@ gh api -X PUT "repos/$REPO/branches/main/protection" \
 }
 JSON
 
-echo "==> auto-delete merged branches, squash merges only"
-gh api -X PATCH "repos/$REPO" -f delete_branch_on_merge=true -f allow_merge_commit=false \
+echo "==> rebase merges only, merged branches are kept"
+gh api -X PATCH "repos/$REPO" -f delete_branch_on_merge=false -f allow_merge_commit=false \
     -f allow_rebase_merge=false -f allow_squash_merge=true >/dev/null
 
 echo "==> trigger CI once so the required checks exist"
